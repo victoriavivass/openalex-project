@@ -1,0 +1,28 @@
+firm,institution_id,openalex_name,country,ror,cs_papers_2014_2022,included,reason
+"Alphabet (Google, DeepMind)",I4210128969,Alphabet (United States),US,https://ror.org/02e9yx751,9024,1,Core Big Tech firm with a large research lab
+Microsoft,I1290206253,Microsoft (United States),US,https://ror.org/00d0nc645,12435,1,Core Big Tech firm with a large research lab
+Meta (Facebook),I4210114444,Meta (United States),US,https://ror.org/01zbnvs85,3423,1,Core Big Tech firm with a large research lab
+Amazon,I1311688040,Amazon (United States),US,https://ror.org/04mv4n011,2847,1,Core Big Tech firm with a large research lab
+Apple,I4210153776,Apple (United States),US,https://ror.org/059hsda18,458,1,Core Big Tech firm with a large research lab
+IBM,I1341412227,IBM (United States),US,https://ror.org/05hh8d621,10256,1,Core Big Tech firm with a large research lab
+Nvidia,I4210127875,Nvidia (United States),US,https://ror.org/03jdj4y14,1773,1,Core Big Tech firm with a large research lab
+Intel,I1343180700,Intel (United States),US,https://ror.org/01ek73717,4544,1,Core Big Tech firm with a large research lab
+Cisco,I135428043,Cisco Systems (United States),US,https://ror.org/03yt1ez60,776,1,Networking research lab; added from the extended candidate list
+Oracle,I1342911587,Oracle (United States),US,https://ror.org/006c77m33,540,1,"Oracle Labs (databases, programming languages); added from the extended list"
+SAP,I4210132444,"Systems, Applications & Products in Data Processing (Germany)",DE,https://ror.org/03dsc8d33,602,1,"SAP research (enterprise software, data management); added from the extended list"
+AMD,I4210137977,Advanced Micro Devices (United States),US,https://ror.org/04kd6c783,410,1,Processor and GPU research; added from the extended list
+Salesforce,I4210155268,Salesforce (United States),US,https://ror.org/057315g56,360,1,"Salesforce Research, active in AI and NLP; added from the extended list"
+Samsung,I2250650973,Samsung (South Korea),KR,https://ror.org/04w3jy968,4022,1,Core Big Tech firm with a large research lab
+Samsung,I4399598381,Samsung Advanced Institute of Technology (South Korea),KR,https://ror.org/04axnyp10,212,1,Core Big Tech firm with a large research lab
+Huawei,I2250955327,Huawei Technologies (China),CN,https://ror.org/00cmhce21,4840,1,Core Big Tech firm with a large research lab
+Alibaba,I45928872,Alibaba Group (China),CN,https://ror.org/00k642b80,3612,1,Core Big Tech firm with a large research lab
+Tencent,I2250653659,Tencent (China),CN,https://ror.org/00hhjss72,3412,1,Core Big Tech firm with a large research lab
+Baidu,I98301712,Baidu (China),CN,https://ror.org/03vs3wt56,1841,1,Core Big Tech firm with a large research lab
+ByteDance,I4405256866,ByteDance (China),CN,https://ror.org/04m8av638,713,1,Core Big Tech firm with a large research lab
+Broadcom,I4210127325,Broadcom (United States),,,156,0,Chip maker; fewer than 300 CS papers over 2014-2022
+SK Hynix,I4405272917,SK Hynix (South Korea),,,103,0,Memory chip maker; fewer than 300 CS papers over 2014-2022
+ASML,I927257375,ASML (Netherlands),,,77,0,Lithography equipment; fewer than 300 CS papers over 2014-2022
+Dell,I4210149435,DELL (United States),,,116,0,Hardware vendor; fewer than 300 CS papers over 2014-2022
+Palo Alto Networks,I4210108451,Palo Alto Networks (United States),,,56,0,Security vendor; fewer than 300 CS papers over 2014-2022
+Anthropic,,,,,0,0,Founded in 2021; no CS paper in OpenAlex over 2014-2022
+Palantir,,,,,0,0,No Palantir institution with CS output found in OpenAlex
