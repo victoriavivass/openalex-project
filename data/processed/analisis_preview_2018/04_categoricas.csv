@@ -1,0 +1,17 @@
+﻿columna,valor,frecuencia,%_del_total
+group,company,250,50.0
+group,noncompany,250,50.0
+venue_type,journal,402,80.4
+venue_type,,53,10.6
+venue_type,repository,37,7.4
+venue_type,conference,8,1.6
+subfield,Information Systems,110,22.0
+subfield,Artificial Intelligence,103,20.6
+subfield,Computer Networks and Communications,76,15.2
+subfield,Computer Vision and Pattern Recognition,72,14.4
+subfield,Computational Theory and Mathematics,32,6.4
+subfield,Signal Processing,25,5.0
+subfield,Software,23,4.6
+subfield,Hardware and Architecture,20,4.0
+subfield,Computer Graphics and Computer-Aided Design,19,3.8
+subfield,Human-Computer Interaction,15,3.0
