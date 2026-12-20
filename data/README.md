@@ -11,11 +11,19 @@ Data files are **not tracked in git** (see `.gitignore`). Only this README and t
 
 ## How to get the data
 
+`papers_clean.parquet` is published as a GitHub Release asset (public, no login needed):
+
+- release page: https://github.com/victoriavivass/openalex-project/releases/tag/data-2026-12-05
+- direct download: https://github.com/victoriavivass/openalex-project/releases/download/data-2026-12-05/papers_clean.parquet
+
+**The tag `data-2026-12-05` must never be renamed or deleted**: the notebook downloads the data from this URL.
+
 - **To reproduce the results**, nothing to do: `notebooks/final_project.ipynb` downloads `papers_clean.parquet`
-  from the public link in its `DATA_URL` into `data/processed/papers_clean.parquet`, and uses that local copy if
+  from the direct URL above (its `DATA_URL`) into `data/processed/papers_clean.parquet`, and uses that local copy if
   it already exists.
-- **To use the files locally**, download them from the same link (or from the group's Google Drive folder, which has
-  the same `data/processed` structure) and put them in `data/processed/`.
+- **To use the files locally**, download `papers_clean.parquet` from the direct URL above and put it in
+  `data/processed/`. `country_year_clean.parquet` is not in the release: get it from the group's Google Drive folder
+  (same `data/processed` structure) or rebuild it.
 - **To rebuild them** from the sources, run `python scripts/run_all.py` (see the main README). OpenAlex changes over
   time, so a rebuild will not match the reference version exactly.
 

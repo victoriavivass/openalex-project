@@ -79,15 +79,22 @@ tracked in git, so copy them over if a rebuild changes them.
 
 **Reference version.** OpenAlex is updated continuously (new papers, new citations, reclassified topics), so a new
 run will not give exactly the same files. The files dated **5 December 2026** are the reference version used for
-the results; see [data/README.md](data/README.md) for how to get them.
+the results. `papers_clean.parquet` is published as a GitHub Release:
+
+- release page: https://github.com/victoriavivass/openalex-project/releases/tag/data-2026-12-05
+- direct download: https://github.com/victoriavivass/openalex-project/releases/download/data-2026-12-05/papers_clean.parquet
+
+The notebook downloads the file from that direct URL, so **the tag `data-2026-12-05` must never be renamed or
+deleted**. Size and SHA-256 of the reference files are in [data/README.md](data/README.md).
 
 ## (B) Reproducing the results
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<GITHUB_USER>/<REPOSITORY>/blob/main/notebooks/final_project.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/victoriavivass/openalex-project/blob/main/notebooks/final_project.ipynb)
 
 Open `notebooks/final_project.ipynb` in Google Colab (badge above) and run all cells. The notebook does not need
 the rest of the repository: its first code cell installs what Colab may be missing, and it downloads
-`papers_clean.parquet` automatically from `DATA_URL` (set in the setup cell). If a local copy exists at
+`papers_clean.parquet` automatically from `DATA_URL` (set in the setup cell), the direct download URL of the
+GitHub Release asset (tag `data-2026-12-05`, which must never be renamed or deleted). If a local copy exists at
 `data/processed/papers_clean.parquet`, it is used instead, so the notebook also runs from a clone of the repository,
 from the root or from `notebooks/`.
 
