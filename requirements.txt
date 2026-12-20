@@ -1,3 +1,11 @@
+# (A) database pipeline
 requests
 pandas
-pyarrow
+pyarrow>=21  # papers_clean.parquet was written with pyarrow 21; older versions cannot read it
+
+# (B) analysis notebook (already installed in Google Colab, except gdown)
+numpy
+matplotlib
+scikit-learn>=1.2
+torch
+gdown

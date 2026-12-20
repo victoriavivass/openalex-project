@@ -1,7 +1,17 @@
+# Data: never tracked (see data/README.md); data/reference/ is tracked
+data/raw/
+data/processed/
+*.parquet
+
+# Secrets
 .env
-.venv/
+
+# Notebook outputs
+figures/
+results/
+
+# Python and Jupyter
 __pycache__/
 *.pyc
-data/raw/
-data/processed/*.csv
-data/processed/*.parquet
+.ipynb_checkpoints/
+.venv/
